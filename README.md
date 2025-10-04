@@ -51,3 +51,7 @@ Improve performance
 ## Update
 
 Fix security issue
+
+## Update
+
+Update package.json
