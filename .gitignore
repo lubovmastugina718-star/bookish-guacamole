@@ -13,3 +13,5 @@ node_modules/
 # Add retry logic
 
 # Add input validation
+
+# Add type hints
