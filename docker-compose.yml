@@ -3,3 +3,5 @@ version: 1.0.0
 description: Fix formatting
 
 # Improve code readability
+
+# Add type hints
