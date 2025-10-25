@@ -1,7 +1,4 @@
 {
-  "name": "package",
-  "version": "1.0.0",
-  "description": "Update build script"
+  "name": "bookish-guacamole",
+  "version": "1.0.2"
 }
-
-# Refactor code structure
