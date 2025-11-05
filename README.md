@@ -67,3 +67,7 @@ Update config files
 ## Update
 
 Update documentation
+
+## Update
+
+Fix memory leak
