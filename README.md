@@ -71,3 +71,7 @@ Update documentation
 ## Update
 
 Fix memory leak
+
+## Update
+
+Improve error handling
