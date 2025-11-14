@@ -1,3 +1,5 @@
 controller
 
 Refactor code structure
+
+# Add new utility function
