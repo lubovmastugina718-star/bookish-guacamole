@@ -13,3 +13,7 @@ Add retry logic
 # Add retry logic
 
 # Fix null pointer
+
+## Update
+
+Add new endpoint
