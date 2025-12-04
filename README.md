@@ -75,3 +75,7 @@ Fix memory leak
 ## Update
 
 Improve error handling
+
+## Update
+
+Fix memory allocation
