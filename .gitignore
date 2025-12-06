@@ -3,3 +3,5 @@ node_modules/
 *.log
 
 # Fix bug in validation
+
+# Fix data parsing
