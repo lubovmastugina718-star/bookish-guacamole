@@ -21,3 +21,7 @@ Add new endpoint
 ## Update
 
 Fix null pointer
+
+## Update
+
+Add configuration options
