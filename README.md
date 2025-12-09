@@ -83,3 +83,7 @@ Fix memory allocation
 ## Update
 
 Fix async/await issue
+
+## Update
+
+Add error handling
