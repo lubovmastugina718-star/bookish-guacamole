@@ -7,3 +7,5 @@ description: Fix formatting
 # Add type hints
 
 # Update .gitignore
+
+# Add error handling
