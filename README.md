@@ -87,3 +87,7 @@ Fix async/await issue
 ## Update
 
 Add error handling
+
+## Update
+
+Add configuration options
