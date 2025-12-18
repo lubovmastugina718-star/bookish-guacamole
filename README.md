@@ -91,3 +91,7 @@ Add error handling
 ## Update
 
 Add configuration options
+
+## Update
+
+Fix typo in README
