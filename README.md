@@ -95,3 +95,7 @@ Add configuration options
 ## Update
 
 Fix typo in README
+
+## Update
+
+Fix memory allocation
