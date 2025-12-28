@@ -25,3 +25,7 @@ Fix null pointer
 ## Update
 
 Add configuration options
+
+## Update
+
+Add caching mechanism
