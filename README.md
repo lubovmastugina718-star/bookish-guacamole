@@ -29,3 +29,7 @@ Add configuration options
 ## Update
 
 Add caching mechanism
+
+## Update
+
+Fix formatting
