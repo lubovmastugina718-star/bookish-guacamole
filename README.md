@@ -99,3 +99,7 @@ Fix typo in README
 ## Update
 
 Fix memory allocation
+
+## Update
+
+Fix null pointer
