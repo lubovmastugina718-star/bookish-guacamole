@@ -103,3 +103,7 @@ Fix memory allocation
 ## Update
 
 Fix null pointer
+
+## Update
+
+Update dependencies version
