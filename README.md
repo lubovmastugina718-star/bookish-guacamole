@@ -107,3 +107,7 @@ Fix null pointer
 ## Update
 
 Update dependencies version
+
+## Update
+
+Update config files
