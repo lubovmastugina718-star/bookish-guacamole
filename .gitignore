@@ -19,3 +19,5 @@ node_modules/
 # Update error codes
 
 # Add error handling
+
+# Add type hints
