@@ -111,3 +111,7 @@ Update dependencies version
 ## Update
 
 Update config files
+
+## Update
+
+Update build script
