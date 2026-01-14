@@ -21,3 +21,5 @@ node_modules/
 # Add error handling
 
 # Add type hints
+
+# Add logging
