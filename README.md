@@ -37,3 +37,7 @@ Fix formatting
 ## Update
 
 Add caching mechanism
+
+## Update
+
+Fix security issue
