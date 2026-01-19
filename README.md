@@ -41,3 +41,5 @@ Add caching mechanism
 ## Update
 
 Fix security issue
+
+# Update build script
