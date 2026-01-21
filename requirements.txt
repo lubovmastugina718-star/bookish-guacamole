@@ -5,3 +5,5 @@
 # Update documentation
 
 # Add new endpoint
+
+# Add configuration options
