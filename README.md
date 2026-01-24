@@ -115,3 +115,7 @@ Update config files
 ## Update
 
 Update build script
+
+## Update
+
+Fix null pointer
