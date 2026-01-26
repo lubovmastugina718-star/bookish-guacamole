@@ -23,3 +23,5 @@ node_modules/
 # Add type hints
 
 # Add logging
+
+# Fix edge case
